@@ -1,1 +1,2 @@
-Welcome to the McDonalds wiki!
+# Welcome to the Mcdonalds's POS Wiki 
+just showing you have this works
